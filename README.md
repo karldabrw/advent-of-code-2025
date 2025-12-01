@@ -8,6 +8,7 @@ Merry Christmas!
 ~ Karol
 
 ## Repo structure:
+```
 .
 ├── inputs/
 │   ├── in_1_1.txt
@@ -23,3 +24,4 @@ Merry Christmas!
 ├── utils.py
 ├── problem_1.py
 └── ...
+```
